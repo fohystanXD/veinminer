@@ -1,0 +1,20 @@
+[package]
+name = "pojarush_villager_pickup"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "PR Villager Pickup: /pickup turns the nearest villager into a spawn egg that keeps its trades."
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+horizon-mod-sdk = { path = "../../crates/horizon-mod-sdk" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+
+[workspace]

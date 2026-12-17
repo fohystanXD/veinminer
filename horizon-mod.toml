@@ -1,0 +1,15 @@
+id = "pojarush_villager_pickup"
+name = "PR Villager Pickup"
+version = "1.0.0"
+description = "Type /pickup next to a villager and it becomes a spawn egg in your inventory, with its trades, level and name. Use the egg on the ground to put the villager back down."
+authors = ["fohystanXD"]
+api = "0.3"
+side = "server"
+capabilities = ["players", "entities", "server-commands"]
+minecraft = "26.3"
+license = "MIT"
+
+[contact]
+homepage = "https://github.com/fohystanXD/Pojarush_Test3"
+sources = "https://github.com/fohystanXD/Pojarush_Test3/tree/main/horizon/mods/pojarush-villager-pickup"
+issues = "https://github.com/fohystanXD/Pojarush_Test3/issues"
